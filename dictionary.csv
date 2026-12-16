@@ -2421,3 +2421,4 @@ absorption maxima (in buffer ph 8.0);Максимумы поглощения (в
 490 nm;490 nm
 uv absorbance ratio (p-15/p+15);Коэффициент поглощения УФ-излучения (P-15/P+15)
 specific absorptivity 1%/1cm (at λmax; buffer ph 8.0);Удельный показатель поглощения 1%/1см (при λmax; буферный pH 8,0)
+min 1700;Min 1700
